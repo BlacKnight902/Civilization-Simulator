@@ -13,7 +13,12 @@ REQUIRED = (
     "docs/DEVELOPMENT_WORKFLOW.md",
     "docs/ARCHITECTURE_STATUS.md",
     "docs/DECISIONS/ADR-0001-repository-bootstrap-boundary.md",
+    "docs/DESIGN_HANDOFF.md",
+    "docs/TELEMETRY_POLICY.md",
+    "scripts/verify_repository.py",
+    ".github/workflows/repository-validation.yml",
 )
+
 
 def main() -> int:
     failures: list[str] = []
@@ -41,6 +46,7 @@ def main() -> int:
     print("README relative links: valid.")
     print("This check does not validate a Godot project or simulation behavior.")
     return 0
+
 
 if __name__ == "__main__":
     sys.exit(main())

@@ -1,0 +1,21 @@
+# Godot generated/imported data
+.godot/
+
+# Godot exported builds
+/export.cfg
+/export_presets.cfg
+/build/
+/dist/
+
+# Editor and operating-system noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.local

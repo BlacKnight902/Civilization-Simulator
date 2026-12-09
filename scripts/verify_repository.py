@@ -15,6 +15,7 @@ REQUIRED = (
     "docs/DECISIONS/ADR-0001-repository-bootstrap-boundary.md",
     "docs/DESIGN_HANDOFF.md",
     "docs/TELEMETRY_POLICY.md",
+    "docs/CI_BASELINE.md",
     "scripts/verify_repository.py",
     ".github/workflows/repository-validation.yml",
 )
